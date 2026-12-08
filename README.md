@@ -81,7 +81,7 @@ reliable-rentals/
 ├── README.md
 ├── .gitignore
 ├── src/
-│   └── reliable_rentals.py
+│   └── main.py
 ├── docs/
 │   └── [Reports for Parts 1, 2, and 3]
 └── screenshots/
@@ -106,10 +106,10 @@ Clone the repository and run the Python script from the repository root:
 ```bash
 git clone https://github.com/lermilio/reliable-rentals.git
 cd reliable-rentals
-python src/reliable_rentals.py
+python src/main.py
 ```
 
-If your system uses `python3` instead of `python`, run `python3 src/reliable_rentals.py`.
+If your system uses `python3` instead of `python`, run `python3 src/main.py`.
 
 The program creates or opens `reliable_rentals.db`, enables foreign key enforcement, creates the five tables, loads sample data, displays the initial table contents, and executes the five example transactions. Results are printed to the terminal.
 
